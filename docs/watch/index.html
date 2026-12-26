@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta name=referrer content=no-referrer><title>NASA TV • Watch Together</title><style>body{background:#0b0b0f;color:white;font:18px system-ui;text-align:center;padding:15vh 16px}a{display:block;color:white;padding:16px;margin:20px auto;max-width:320px}#open{background:#e50914;border-radius:20px}</style><h1>NASA TV</h1><p>المشاهدة معًا • Watch Together</p><a id=open>فتح الغرفة • Open room</a><a href="https://github.com/rog119992-dot/NASA-TV-Updates/releases/latest">تحديث التطبيق • Update app</a><script>
+const a=document.getElementById('open'),m=location.hash.match(/^#([a-f0-9-]{36})(?:\.([a-z0-9_-]{1,80}))?$/i);
+if(m) a.href='intent://watch/'+m[1]+'?v=2&invite='+(m[2]||'')+'#Intent;scheme=nasaflix;package=com.nasaflix;end'; else a.textContent='دعوة غير صالحة • Invalid invite';
+</script>
